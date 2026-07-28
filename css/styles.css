@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    padding: 24px;
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+#searchSection {
+    text-align: center;
+}
+label {
+    display: block;
+    margin-bottom: 24px;
+}
+input {
+    padding: 8px;
+}
+#searchContainer {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 24px;
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
