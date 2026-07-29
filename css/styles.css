@@ -1,24 +1,43 @@
+/* ============= BODY ============= */
+
 body {
     margin: 0;
     padding: 24px;
     background-color: #121212;
     color: #f5f5f5;
+    font-family: "Poppins", sans-serif;
 }
+
+
+/* ============= HEADER =============*/
 
 header {
     text-align: center;
-    margin-bottom: 40px;
+    margin: 50px 0;
 }
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+header p {
+    font-size: 18px;
+    color: #bdbdbd;
+}
+
+
+/* ============= SEARCH =============*/
+
 #searchSection {
     text-align: center;
 }
+
 label {
     display: block;
     margin-bottom: 24px;
 }
-input {
-    padding: 8px;
-}
+
 #searchContainer {
     max-width: 600px;
     margin: 0 auto;
@@ -26,4 +45,221 @@ input {
     background-color: #1e1e1e;
     border-radius: 12px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Controles del buscador */
+
+#searchGroup {
+    display: flex;
+    gap: 12px;
+}
+
+#searchInput {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#searchButton {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background-color: #E62429;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#searchButton:hover {
+    background-color: #b71c1c;
+}
+
+/* ============= RESULTS ============= */
+
+#resultsSection {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.characterCard {
+    background-color: #1f1f1f;
+    border-radius: 32px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.characterCard img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.characterCard h2 {
+    margin: 16px 10px 8px;
+    font-size: 20px;
+}
+
+.characterCard p {
+    margin: 0 10px 18px;
+    color: #bdbdbd;
+}
+
+.detailButton {
+    margin-bottom: 20px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #E62429;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.detailButton:hover {
+    background-color: #b71c1c;
+}
+
+.noResults {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 18px;
+    color: #bdbdbd;
+}
+
+/* ============= MODAL ============= */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modalContent {
+    width: 100%;
+    max-width: 700px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    padding: 24px;
+    background-color: #1f1f1f;
+    border-radius: 12px;
+}
+
+.closeModal {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    border: none;
+    background-color: #e62429;
+    color: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#modalInformation {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+#modalInformation img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+#modalInformation h2 {
+    margin-top: 0;
+    font-size: 32px;
+}
+
+#modalInformation p {
+    margin: 18px 0;
+    color: #d6d6d6;
+}
+
+/* ============= RESPONSIVE ============= */
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+    }
+
+    header {
+        margin: 32px 0;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    #searchContainer {
+        padding: 18px;
+    }
+
+    #searchGroup {
+        flex-direction: column;
+    }
+
+    #searchButton {
+        width: 100%;
+    }
+
+    #resultsSection {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .characterCard img {
+        height: 360px;
+    }
+
+    .modal {
+        padding: 10px;
+    }
+
+    .modalContent {
+        max-height: calc(100vh - 20px);
+        padding: 16px;
+        overflow-y: auto;
+    }
+
+    #modalInformation {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    #modalInformation img {
+        width: 100%;
+        height: 320px;
+        max-height: none;
+        object-fit: cover;
+        object-position: top;
+    }
+
+    #modalInformation h2 {
+        margin: 0;
+        font-size: 26px;
+    }
 }

@@ -6,6 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Entre Héroes y Villanos</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="./css/styles.css">
 
 </head>
@@ -17,6 +21,7 @@
     </header>
 
     <main>
+        <!-- Sección de búsqueda -->
         <section id="searchSection">
             <div id="searchContainer">
                 
@@ -39,9 +44,26 @@
             </div>
         </section>
         
+        <!-- Sección de resultados -->
         <section id="resultsSection">
 
+            <!-- Acá se mostrarán las tarjetas de los personajes -->
+
         </section>
+
+        <!-- Modal con la información del personaje -->
+        <div id="characterModal" class="modal">
+            <div class="modalContent">
+                <button id="closeModal" class="closeModal">X</button>
+                
+                <div id="modalInformation">
+                    <!-- Acá se mostrará la información del personaje -->
+                </div>
+            </div>
+        </div>
+
     </main>
+
+    <script src="./js/app.js"></script>
 </body>
 </html>
