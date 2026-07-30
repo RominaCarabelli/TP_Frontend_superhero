@@ -15,34 +15,81 @@
 </head>
 
 <body>
-    <header>
-        <h1>Entre Héroes y Villanos</h1>
-        <p>Buscá y encontrá información detallada sobre héroes y villanos de distintos universos.</p>
+    <header id="mainHeader">
+        <div class="headerContent">
+            <h1>Entre Héroes y Villanos</h1>
+
+            <p>
+                Buscá y encontrá información detallada sobre héroes y villanos
+                de distintos universos.
+            </p>
+        </div>
     </header>
 
+    <section id="quotesSection">
+
+    <article class="quoteCard heroQuote">
+
+        <blockquote>
+            "No tiene nada de malo sentir miedo, siempre y cuando no te dejes vencer."
+        </blockquote>
+
+        <p class="quoteAuthor">
+            — Capitán América —
+        </p>
+
+    </article>
+
+    <article class="quoteCard villainQuote">
+
+        <blockquote>
+            "Las elecciones más difíciles requieren las voluntades más fuertes."
+        </blockquote>
+
+        <p class="quoteAuthor">
+            — Thanos —
+        </p>
+
+    </article>
+
+</section>
+
     <main>
+
         <!-- Sección de búsqueda -->
         <section id="searchSection">
             <div id="searchContainer">
                 
-            <label for="searchInput">
-                Buscar héroe o villano
-            </label>
+                <label for="searchInput">
+                    Buscar héroe o villano
+                </label>
+                
+                <div id="searchGroup">
+                    <input 
+                    type="text"
+                    id="searchInput"
+                    placeholder="Escribí un nombre..."
+                    >
+                    <button type="button" id="searchButton">
+                        Buscar
+                    </button>
+                </div>
 
-            <div id="searchGroup">
-            <input 
-                type="text"
-                id="searchInput"
-                placeholder="Escribí un nombre..."
-            >
+                <div id="orderGroup">
+                    <label for="orderSelect">
+                        Ordenar resultados
+                    </label>
 
-            <button type="button" id="searchButton">
-                Buscar
-            </button>
-            </div>
-
+                    <select id="orderSelect">
+                        <option value="default">Orden original</option>
+                        <option value="asc">A - Z</option>
+                        <option value="desc">Z - A</option>
+                    </select>
+                </div>
             </div>
         </section>
+
+        <p id="resultsCount"></p>
         
         <!-- Sección de resultados -->
         <section id="resultsSection">
@@ -50,6 +97,32 @@
             <!-- Acá se mostrarán las tarjetas de los personajes -->
 
         </section>
+
+    <div id="pagination">
+        <button type="button" id="firstButton">
+            « Primera
+        </button>
+
+        <button type="button" id="previousButton">
+            Anterior
+        </button>
+
+        <label for="pageSelect">
+            Página
+        </label>
+
+        <select id="pageSelect"></select>
+
+        <p id="pageInformation"></p>
+
+        <button type="button" id="nextButton">
+            Siguiente
+        </button>
+
+        <button type="button" id="lastButton">
+            Última »
+        </button>
+    </div>
 
         <!-- Modal con la información del personaje -->
         <div id="characterModal" class="modal">
